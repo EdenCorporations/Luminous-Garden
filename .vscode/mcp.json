@@ -4,8 +4,16 @@
       "type": "http",
       "url": "https://stitch.googleapis.com/mcp",
       "headers": {
-        "X-Goog-Api-Key": "AQ.Ab8RN6JFWduzZ5P5V23NMOxXSdJlbYa005Uz6az6oOV8r7Ttow"
+        "X-Goog-Api-Key": "${input:stitch-api-key}"
       }
     }
-  }
+  },
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "stitch-api-key",
+      "description": "Google Stitch API key",
+      "password": true
+    }
+  ]
 }
